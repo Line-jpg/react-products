@@ -6,10 +6,10 @@ function App() {
     <>
       <header>
         <h1>Products</h1>
-        <main>
-          <ProductGrid />
-        </main>
       </header>
+      <main>
+        <ProductGrid />
+      </main>
     </>
   );
 }
